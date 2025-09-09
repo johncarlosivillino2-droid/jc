@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>For My Love ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --pink: #ff4d6d;
+      --light: #fff0f5;
+      --dark: #2b2b2b;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: "Poppins", sans-serif;
+      background: var(--light);
+      color: var(--dark);
+      scroll-behavior: smooth;
+    }
+    header {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+                  url("https://source.unsplash.com/1600x900/?romantic,couple") center/cover no-repeat;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+    }
+    header h1 {
+      font-family: "Great Vibes", cursive;
+      font-size: 4rem;
+      margin-bottom: 1rem;
+      animation: fadeIn 3s ease-in-out;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+    header a {
+      text-decoration: none;
+      padding: 12px 24px;
+      background: var(--pink);
+      color: white;
+      border-radius: 30px;
+      font-weight: 500;
+      transition: background 0.3s;
+    }
+    header a:hover {
+      background: #e33c59;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+      text-align: center;
+    }
+    section h2 {
+      font-family: "Great Vibes", cursive;
+      font-size: 3rem;
+      color: var(--pink);
+      margin-bottom: 1rem;
+    }
+    section p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      margin-top: 30px;
+    }
+    .gallery img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,.15);
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: var(--pink);
+      color: white;
+      margin-top: 40px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px);}
+      to { opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+<body>
+  <!-- Hero Section -->
+  <header>
+    <h1>For My Love 💖</h1>
+    <p>You are my favorite person, my happiness, my forever.</p>
+    <a href="#letter">Read My Letter</a>
+  </header>
+
+  <!-- Love Letter Section -->
+  <section id="letter">
+    <h2>My lalove</h2>
+    <p>
+      My dearest <strong>[kimberly Sabado]</strong>, <br><br>
+      Every day with you feels like a beautiful dream that I never want to end.
+      You are the reason I smile brighter, laugh louder, and love deeper.
+      I am so grateful that our paths crossed, and I promise to keep choosing you—
+      today, tomorrow, and for all the days to come. 💕
+    </p>
+    <p>
+      Yours forever, <br>
+      <em>[jc!]</em>
+    </p>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery">
+    <h2>Our Memories 📸</h2>
+    <p>Some of the moments that remind me how lucky I am to have you.</p>
+    <div class="gallery">
+      <img src="1.jpg" alt="Memory 1">
+      <img src="2.jpg" alt="Memory 2">
+      <img src="3.jpg" alt="Memory 3">
+    
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Made with ❤️ by [jc!] for [Kimberly]</p>
+  </footer>
+</body>
+</html>
